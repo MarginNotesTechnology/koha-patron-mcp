@@ -1,0 +1,3 @@
+PASS: Official local OpenCLIP weights, 512-dimensional index, synthetic text-to-image and image-to-image rankings.
+Text top hit: Synthetic circle 0.326
+Image top hit: Synthetic circle 1.0

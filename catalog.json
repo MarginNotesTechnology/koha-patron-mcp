@@ -1,0 +1,120 @@
+[
+  {
+    "id": 1,
+    "title": "The Hunt for Red October",
+    "author": "Tom Clancy",
+    "subjects": [
+      "submarine",
+      "Cold War",
+      "thriller"
+    ],
+    "series": "Jack Ryan",
+    "volume": null,
+    "demo_cover": "white background red hammer sickle Soviet symbol"
+  },
+  {
+    "id": 2,
+    "title": "Patriot Games",
+    "author": "Tom Clancy",
+    "subjects": [
+      "spy",
+      "thriller"
+    ],
+    "series": "Jack Ryan",
+    "volume": null,
+    "demo_cover": "dark blue background yellow text"
+  },
+  {
+    "id": 3,
+    "title": "The Cardinal of the Kremlin",
+    "author": "Tom Clancy",
+    "subjects": [
+      "spy",
+      "Cold War",
+      "thriller"
+    ],
+    "series": "Jack Ryan",
+    "volume": null,
+    "demo_cover": "black background green geometry"
+  },
+  {
+    "id": 4,
+    "title": "The Lighthouse Compass",
+    "author": "Alex Example",
+    "subjects": [
+      "mystery",
+      "coast"
+    ],
+    "series": "Harbor Mysteries",
+    "volume": 1,
+    "demo_cover": "blue ocean white lighthouse"
+  },
+  {
+    "id": 5,
+    "title": "The Fogbound Map",
+    "author": "Alex Example",
+    "subjects": [
+      "mystery",
+      "coast"
+    ],
+    "series": "Harbor Mysteries",
+    "volume": 2,
+    "demo_cover": "gray fog green map"
+  },
+  {
+    "id": 6,
+    "title": "The Last Lantern",
+    "author": "Alex Example",
+    "subjects": [
+      "mystery",
+      "coast"
+    ],
+    "series": "Harbor Mysteries",
+    "volume": 3,
+    "demo_cover": "orange lantern dark black background"
+  },
+  {
+    "id": 7,
+    "title": "The Clocktower Secret",
+    "author": "Avery Reed",
+    "subjects": [
+      "mystery"
+    ],
+    "series": "",
+    "volume": null,
+    "demo_cover": "yellow clock black tower"
+  },
+  {
+    "id": 8,
+    "title": "Fog over Lantern Bay",
+    "author": "Avery Reed",
+    "subjects": [
+      "mystery"
+    ],
+    "series": "",
+    "volume": null,
+    "demo_cover": "gray fog blue sky"
+  },
+  {
+    "id": 9,
+    "title": "Library Lantern",
+    "author": "Alex Example",
+    "subjects": [
+      "mystery"
+    ],
+    "series": "",
+    "volume": null,
+    "demo_cover": "orange lantern black background"
+  },
+  {
+    "id": 10,
+    "title": "Beneath the Pine Trees",
+    "author": "Alex Example",
+    "subjects": [
+      "mystery"
+    ],
+    "series": "",
+    "volume": null,
+    "demo_cover": "green trees white sky"
+  }
+]

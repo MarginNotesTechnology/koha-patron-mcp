@@ -1,0 +1,222 @@
+
+search_catalog
+{
+  "records": [
+    {
+      "id": 3,
+      "title": "The Cardinal of the Kremlin",
+      "author": "Tom Clancy",
+      "subjects": [
+        "spy",
+        "Cold War",
+        "thriller"
+      ],
+      "series": "Jack Ryan",
+      "volume": null
+    },
+    {
+      "id": 1,
+      "title": "The Hunt for Red October",
+      "author": "Tom Clancy",
+      "subjects": [
+        "submarine",
+        "Cold War",
+        "thriller"
+      ],
+      "series": "Jack Ryan",
+      "volume": null
+    }
+  ],
+  "next_page": null,
+  "scope": "Indexed public catalog; may not include every edition or externally published title.",
+  "mode": "synthetic demo"
+}
+
+branch_availability
+{
+  "branches": [
+    {
+      "branch": "Maple Main Library",
+      "counts": {
+        "Available": 1,
+        "Checked out": 1
+      }
+    },
+    {
+      "branch": "Pine Rural Branch",
+      "counts": {
+        "Available": 1,
+        "Checked out": 0
+      }
+    }
+  ],
+  "partial": false,
+  "note": "Synthetic demonstration only."
+}
+
+search_cover_description
+{
+  "records": [
+    {
+      "id": 1,
+      "title": "The Hunt for Red October",
+      "author": "Tom Clancy",
+      "subjects": [
+        "submarine",
+        "Cold War",
+        "thriller"
+      ],
+      "series": "Jack Ryan",
+      "volume": null,
+      "similarity": 0.894
+    },
+    {
+      "id": 10,
+      "title": "Beneath the Pine Trees",
+      "author": "Alex Example",
+      "subjects": [
+        "mystery"
+      ],
+      "series": "",
+      "volume": null,
+      "similarity": 0.354
+    },
+    {
+      "id": 4,
+      "title": "The Lighthouse Compass",
+      "author": "Alex Example",
+      "subjects": [
+        "mystery",
+        "coast"
+      ],
+      "series": "Harbor Mysteries",
+      "volume": 1,
+      "similarity": 0.289
+    }
+  ],
+  "mode": "synthetic color/word demonstration, not AI",
+  "note": "Suggestions from indexed covers only; compare edition and cover before relying on a result."
+}
+
+books_in_series
+{
+  "series_title": "The Lantern Bay Mysteries",
+  "source": "local manifest",
+  "source_url": null,
+  "coverage": "demo_only",
+  "authority_truncated": false,
+  "members": [
+    {
+      "title": "The Clocktower Secret",
+      "author": "Avery Reed",
+      "source_volume": "1",
+      "source_url": null,
+      "catalog_status": "Matched catalog edition(s)",
+      "catalog_records": [
+        {
+          "id": 7,
+          "title": "The Clocktower Secret",
+          "author": "Avery Reed",
+          "subjects": [
+            "mystery"
+          ],
+          "series": "",
+          "volume": null,
+          "availability": {
+            "branches": [
+              {
+                "branch": "Maple Main Library",
+                "counts": {
+                  "Available": 1,
+                  "Checked out": 1
+                }
+              },
+              {
+                "branch": "Pine Rural Branch",
+                "counts": {
+                  "Available": 1,
+                  "Checked out": 0
+                }
+              }
+            ],
+            "partial": false,
+            "note": "Synthetic demonstration only."
+          }
+        }
+      ],
+      "edition_results_truncated": false
+    },
+    {
+      "title": "Fog over Lantern Bay",
+      "author": "Avery Reed",
+      "source_volume": "2",
+      "source_url": null,
+      "catalog_status": "Matched catalog edition(s)",
+      "catalog_records": [
+        {
+          "id": 8,
+          "title": "Fog over Lantern Bay",
+          "author": "Avery Reed",
+          "subjects": [
+            "mystery"
+          ],
+          "series": "",
+          "volume": null,
+          "availability": {
+            "branches": [
+              {
+                "branch": "Maple Main Library",
+                "counts": {
+                  "Available": 1,
+                  "Checked out": 0
+                }
+              },
+              {
+                "branch": "Pine Rural Branch",
+                "counts": {
+                  "Available": 0,
+                  "Checked out": 1
+                }
+              }
+            ],
+            "partial": false,
+            "note": "Synthetic demonstration only."
+          }
+        }
+      ],
+      "edition_results_truncated": false
+    },
+    {
+      "title": "The Lighthouse Cipher",
+      "author": "Avery Reed",
+      "source_volume": "3",
+      "source_url": null,
+      "catalog_status": "Not matched in the indexed public catalog; ask the library to verify",
+      "catalog_records": [],
+      "edition_results_truncated": false
+    }
+  ],
+  "next_page": null,
+  "note": "Fictional demo bibliography; not real book metadata.",
+  "order_note": "External volume only if source provided it. Bibliography may be incomplete; catalog matches are not proof of every holding."
+}
+
+my_account
+{
+  "mode": "synthetic demo account only",
+  "current_checkouts": [
+    {
+      "title": "The Lighthouse Compass",
+      "due": "2027-01-15",
+      "overdue": false
+    }
+  ],
+  "holds": [
+    {
+      "title": "The Last Lantern",
+      "pickup_branch": "Pine Rural Branch",
+      "status": "Waiting"
+    }
+  ],
+  "balance": "$0.00"
+}

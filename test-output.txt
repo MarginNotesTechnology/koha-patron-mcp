@@ -1,0 +1,73 @@
+test_editions_and_account (test_local_chat.Tests.test_editions_and_account) ... ok
+test_injection_and_repeat_blocked (test_local_chat.Tests.test_injection_and_repeat_blocked) ... ok
+test_model_cannot_invent_series_query (test_local_chat.Tests.test_model_cannot_invent_series_query) ... ok
+test_natural_language_catalog (test_local_chat.Tests.test_natural_language_catalog) ... ok
+test_no_env_or_prompt_persistence (test_local_chat.Tests.test_no_env_or_prompt_persistence) ... ok
+test_no_model_file_upload (test_local_chat.Tests.test_no_model_file_upload) ... ok
+test_redirect_not_followed_and_errors_sanitized (test_local_chat.Tests.test_redirect_not_followed_and_errors_sanitized) ... ok
+test_series_from_independent_bibliography (test_local_chat.Tests.test_series_from_independent_bibliography) ... ok
+test_unknown_write_or_cross_edition (test_local_chat.Tests.test_unknown_write_or_cross_edition) ... ok
+test_wrong_types_extra_keys (test_local_chat.Tests.test_wrong_types_extra_keys) ... ok
+test_bounded_pagination (test_patron.ApiTests.test_bounded_pagination) ... ok
+test_filtered_status (test_patron.ApiTests.test_filtered_status) ... ok
+test_method_path_allowlist (test_patron.ApiTests.test_method_path_allowlist) ... ok
+test_origin_auth_rejected (test_patron.ApiTests.test_origin_auth_rejected) ... ok
+test_public_visibility_check (test_patron.ApiTests.test_public_visibility_check) ... ok
+test_unauthorized_and_redirect_fail_closed (test_patron.ApiTests.test_unauthorized_and_redirect_fail_closed) ... ok
+test_bad_base64_or_path (test_patron.CoversTests.test_bad_base64_or_path) ... ok
+test_bad_dimensions (test_patron.CoversTests.test_bad_dimensions) ... ok
+test_bad_size (test_patron.CoversTests.test_bad_size) ... ok
+test_image_visual_demo (test_patron.CoversTests.test_image_visual_demo) ... /workspace/scratch/afdcfbf547cb/local-ai-release/margin-notes-koha-patron-v1-local-ai/covers.py:58: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  for p in image.resize((32,32)).getdata():
+ok
+test_model_missing (test_patron.CoversTests.test_model_missing) ... ok
+test_olid (test_patron.CoversTests.test_olid) ... ok
+test_open_library_link (test_patron.CoversTests.test_open_library_link) ... ok
+test_text_visual_demo (test_patron.CoversTests.test_text_visual_demo) ... ok
+test_thumbnail_cache_rate_limit_and_privacy (test_patron.CoversTests.test_thumbnail_cache_rate_limit_and_privacy) ... ok
+test_thumbnail_rate_limit_20 (test_patron.CoversTests.test_thumbnail_rate_limit_20) ... ok
+test_untrusted_url_not_used (test_patron.CoversTests.test_untrusted_url_not_used) ... ok
+test_vision_index_admin_guard (test_patron.CoversTests.test_vision_index_admin_guard) ... ok
+test_account_disabled_default (test_patron.PatronTests.test_account_disabled_default) ... ok
+test_account_only_fixed_demo (test_patron.PatronTests.test_account_only_fixed_demo) ... ok
+test_author (test_patron.PatronTests.test_author) ... ok
+test_authority_match_without_series_tags (test_patron.PatronTests.test_authority_match_without_series_tags) ... ok
+test_bad_field (test_patron.PatronTests.test_bad_field) ... ok
+test_bad_id (test_patron.PatronTests.test_bad_id) ... ok
+test_bad_page (test_patron.PatronTests.test_bad_page) ... ok
+test_branch_names (test_patron.PatronTests.test_branch_names) ... ok
+test_isbn_checksum (test_patron.PatronTests.test_isbn_checksum) ... ok
+test_keyword (test_patron.PatronTests.test_keyword) ... ok
+test_live_account_disabled_even_if_identity_set (test_patron.PatronTests.test_live_account_disabled_even_if_identity_set) ... ok
+test_live_public_snapshot_gate (test_patron.PatronTests.test_live_public_snapshot_gate) ... ok
+test_no_result (test_patron.PatronTests.test_no_result) ... ok
+test_nonindexed_id (test_patron.PatronTests.test_nonindexed_id) ... ok
+test_projection (test_patron.PatronTests.test_projection) ... ok
+test_series_fallback (test_patron.PatronTests.test_series_fallback) ... ok
+test_series_sorted (test_patron.PatronTests.test_series_sorted) ... ok
+test_series_unknown_order (test_patron.PatronTests.test_series_unknown_order) ... ok
+test_title (test_patron.PatronTests.test_title) ... ok
+test_stdio_no_identity_and_staff_tools_absent (test_patron.SDKTests.test_stdio_no_identity_and_staff_tools_absent) ... ok
+test_stdio_real_sdk_legacy (test_patron.SDKTests.test_stdio_real_sdk_legacy) ... ok
+test_thumbnail_mcp_binary_content (test_patron.SDKTests.test_thumbnail_mcp_binary_content) ... ok
+test_ambiguous (test_series_authority.Tests.test_ambiguous) ... ok
+test_demo_and_limit (test_series_authority.Tests.test_demo_and_limit) ... ok
+test_invalid_inputs (test_series_authority.Tests.test_invalid_inputs) ... ok
+test_local_only (test_series_authority.Tests.test_local_only) ... ok
+test_not_found (test_series_authority.Tests.test_not_found) ... ok
+test_redirect_and_sanitized_error (test_series_authority.Tests.test_redirect_and_sanitized_error) ... ok
+test_remote (test_series_authority.Tests.test_remote) ... ok
+test_remote_contact_required (test_series_authority.Tests.test_remote_contact_required) ... ok
+
+----------------------------------------------------------------------
+Ran 58 tests in 35.271s
+
+OK
+
+Additional two-step tool test:
+test_two_step_availability (test_local_chat.Tests.test_two_step_availability) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.707s
+
+OK
